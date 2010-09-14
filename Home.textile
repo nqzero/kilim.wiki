@@ -1,1 +1,3 @@
 Welcome to the kilim wiki!
+
+Please see the docs and examples directories. 
