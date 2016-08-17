@@ -34,7 +34,7 @@ first column: x means resolved, 2.0 means blocks 2.0 release, - means outstandin
 |2.0| ok to drop the maven "build" ? |
 |2.0 ?| description of versioning policy|
 |2.0| can we live with the "Continuation" name|
-
+|2.0| can we live with the "trampoline()" name |
 
 
 
