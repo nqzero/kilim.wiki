@@ -39,6 +39,7 @@ first column: x means resolved, 2.0 means blocks 2.0 release, - means outstandin
 |x| timerservice.queue capacity control |
 |2.0| rename NioSelector|
 |2.0| disentangle Scheduler / AffineThreadPool / timerservice|
+|2.0| is the next version called 2.0.0 ?|
 
 
 
