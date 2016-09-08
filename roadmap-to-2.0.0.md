@@ -37,6 +37,7 @@ first column: x means resolved, 2.0 means blocks 2.0 release, - means outstandin
 |2.0| can we live with the "trampoline()" name |
 |x| race conditions in timerservice|
 |x| timerservice.queue capacity control |
+|2.0| rename NioSelector|
 
 
 
