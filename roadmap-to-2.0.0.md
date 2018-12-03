@@ -42,4 +42,5 @@ first column: x means resolved, 2.0 means blocks 2.0 release, - means outstandin
 |2.0| is the next version called 2.0.0 ?|
 
 
+implement WeavingClassLoader.getResource()
 
